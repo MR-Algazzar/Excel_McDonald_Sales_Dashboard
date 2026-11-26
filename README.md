@@ -8,7 +8,7 @@ Built around a 2022 reporting view with a 2021 comparison, the workbook highligh
 
 > **Dashboard Preview:**
 >
-> ![McDonald's South America Sales Dashboard](Excel_McDonald_Sales_Dashboard.png)
+> <img width="1787" height="787" alt="Excel_McDonald_Sales_Dashboard" src="https://github.com/user-attachments/assets/c21fafad-f538-4b66-a3d4-dd5064ac6a1a" />
 >
 > *The dashboard screenshot shows KPI cards for Sales, Profit, and Customers; a 2022 country sales map; a 2021–2022 monthly sales trend; and a customer satisfaction radar chart.*
 
@@ -137,10 +137,3 @@ This project follows the Excel dashboard tutorial:
 
 The tutorial covers dashboard navigation, layout construction, KPI progress visuals, map charts, line charts, radar charts, and final dashboard formatting.
 
----
-
-## 📁 Repository Files
-
-- `Excel_McDonald_Sales_Dashboard.xlsx` – The Excel workbook containing the dashboard, inputs, and contacts.
-- `Excel_McDonald_Sales_Dashboard.png` – Dashboard preview image used in this README.
-- `README.md` – Project overview, workbook structure, key metrics, features, and usage instructions.
